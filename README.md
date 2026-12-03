@@ -275,3 +275,51 @@ this is the laba number nine and that's it
 18. Пушим ветку main (git push origin main)
 
 19. Пушим документ (git push README.md)
+
+
+## Задание на "5" (Часть 1)
+
+1. Создадим ветку branch1 и переключимся на нее
+
+2. Выполним предложенную команду echo "This is a relevant fact" > file.txt
+
+3. Закоммитим
+
+4. Переключимся на ветку main и выполним команду echo "This is an indispensable truth!" > file.txt
+
+5. Закоммитим
+
+![Работа с echo](5.1/1-5.png)
+
+6. Выведем git log --oneline --graph --all
+
+![Вывод лога](5.1/6.png)
+
+7. Используем merge для объединения веток и получим CONFLICT (так и надо)
+
+8. Посмотрим git status
+
+![Конфликт](5.1/7-8.png)
+
+9. Отредактируем файл в VS Code, добавим его и закоммитим (надпись MERGING пропадет)
+
+![Исправление файла](5.1/9.png 9+.png)
+
+10. Посмотрим log
+
+![Вывод log'а](5.1/10.png)
+
+11. Запушим изменения (git push origin main)
+
+
+
+
+
+
+
+
+
+
+
+
+
