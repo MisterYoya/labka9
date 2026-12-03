@@ -146,3 +146,23 @@ this is the laba number nine and that's it
 17. Проверил репозиторий на GitHub и убедился, что на сервере отображаются обе ветки (`main` и `mybranch`), а последние изменения из `main` также отправлены в `origin/main`.
 
 ![Проверка веток main и mybranch на GitHub](3.2/17.png)
+
+
+
+## Задание на оценку «4». Работа с ветками и слияние (`feature/uppercase`)
+
+Шаги 1–8. Файл `greeting.txt` и ветка `feature/uppercase`
+В ветке `main` создал файл `greeting.txt` с текстом `hello` и закоммитил его. Потом переключился на новую ветку `feature/uppercase`, исправил слово на `HELLO` и снова сделал коммит. После этого `git branch` показал 3 локальные ветки: активную `feature/uppercase`, `main` и `mybranch`.
+![Работа с greeting.txt в main и feature/uppercase](на%204,%20ветка%201%20часть.png)
+
+Шаги 9–12. История коммитов и сравнение веток
+Открыл граф коммитов по всем веткам, вернулся в `main` и сравнил ветки через `git diff main feature/uppercase`. В ветке `main` команда `cat greeting.txt` выводит `hello`, а в `feature/uppercase` записано `HELLO`, что и показал `diff`.
+![Граф коммитов и возврат в main](на%204,%20ветка,%202%20часть.png)
+![Сравнение веток main и feature/uppercase](на%204-ку,%203-ая%20часть,%20ветка.png)
+
+Шаги 13–18. Слияние веток и конфликт
+Отправив коммит `b2eb080` в `origin/main`, я попытался объединить `feature/uppercase` с `main` (`git merge feature/uppercase`), но получил конфликт `CONFLICT (add/add)` в файлах `file2.txt`, `greeting.txt` и `sort.c`, так как ветки развивались параллельно и файлы менялись независимо.
+![Попытка слияния и конфликт в greeting.txt](на%204-ку,%20ветка,%204-ая%20часть.png)
+![Попытка коммита при неразрешённом конфликте](4-ка,%20ветка,%20последняя%20часть.png)
+Из-за конфликта ветка перешла в режим слияния `(main|MERGING)`, а в `greeting.txt` появились разделители конфликта (`<<<<<<< HEAD`, `=======`, `>>>>>>> feature/uppercase`).
+Пока конфликт не исправлен и не закоммичен, Git не даёт удалить ветку (`git branch -d feature/uppercase`), не позволяет влить следующую ветку (`git merge mybranch`) и блокирует обычный коммит (`fatal: Exiting because of an unresolved conflict`).
