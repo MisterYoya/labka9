@@ -13,5 +13,4 @@
 <img width="811" height="981" alt="image" src="https://github.com/user-attachments/assets/2d483f7a-82af-4fc3-897e-cef355d5ccfa" />
 
 
-
 P.S. Сырная шаурма вкусная
