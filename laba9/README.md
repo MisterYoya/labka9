@@ -9,7 +9,7 @@ this is the laba number nine and that's it
 
 1. Перешёл в директорию labka9 и проверил текущую ветку командой git status — активна ветка main, изменений нет (working tree clean).
 
-![Проверка ветки через git status](laba9/3.1/1.png)
+![Проверка ветки через git status](labka9/3.1/1.png)
 
 2. Посмотрел историю коммитов командой git log — в журнале отображается только начальный коммит (Initial commit).
 
